@@ -1,5 +1,5 @@
-
 public class persegi extends BangunDatar {
+
     private double sisi;
 
     public persegi(double sisi) {

@@ -4,7 +4,8 @@ public class BangunDemo {
 
         BangunDatar[] daftar = {
                 new persegi(5),
-                new persegipanjang(6, 4)
+                new persegipanjang(6, 4),
+                new Lingkaran(7)
         };
 
         for (BangunDatar b : daftar) {

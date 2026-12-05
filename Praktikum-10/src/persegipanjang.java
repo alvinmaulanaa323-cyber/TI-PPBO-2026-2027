@@ -1,5 +1,5 @@
-
 public class persegipanjang extends BangunDatar {
+
     private double panjang;
     private double lebar;
 

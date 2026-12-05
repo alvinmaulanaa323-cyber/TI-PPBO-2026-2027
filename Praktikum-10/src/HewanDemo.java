@@ -1,3 +1,4 @@
+
 public class HewanDemo {
     public static void main(String[] args) {
 
@@ -5,14 +6,14 @@ public class HewanDemo {
                 new Kucing("Milo"),
                 new Bebek("Donal"),
                 new Elang("Garuda"),
+                new Pinguin("Piko")
         };
 
         for (Hewan h : daftar) {
             h.bersuara();
 
             if (h instanceof BisaTerbang) {
-                BisaTerbang bt = (BisaTerbang) h;
-                bt.terbang();
+                ((BisaTerbang) h).terbang();
             }
 
             if (h instanceof BisaBerenang) {
